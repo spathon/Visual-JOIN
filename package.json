@@ -24,8 +24,8 @@
   "devDependencies": {
     "@biomejs/biome": "~2.6.10",
     "@preact/preset-vite": "^2.10.6",
-    "baseline-browser-mapping": "^2.11.42",
+    "baseline-browser-mapping": "^2.11.43",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
