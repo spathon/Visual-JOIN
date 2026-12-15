@@ -18,13 +18,13 @@
   "dependencies": {
     "preact": "^11.3.0",
     "preact-iso": "^2.12.2",
-    "preact-render-to-string": "^6.8.3"
+    "preact-render-to-string": "^6.8.4"
   },
   "type": "module",
   "devDependencies": {
     "@biomejs/biome": "~2.6.10",
     "@preact/preset-vite": "^2.10.6",
-    "baseline-browser-mapping": "^2.11.43",
+    "baseline-browser-mapping": "^2.11.44",
     "typescript": "^7.0.2",
     "vite": "^8.4.2"
   }
